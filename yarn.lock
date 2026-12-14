@@ -7653,10 +7653,10 @@ vue-router@^5.6.1:
     unplugin "^3.7.0"
     unplugin-utils "^0.3.2"
 
-vue-sonner@^2.0.9:
-  version "2.0.9"
-  resolved "https://registry.yarnpkg.com/vue-sonner/-/vue-sonner-2.0.9.tgz#32ec9a394eb8903bb40e48d974ce55ffa6be8dc4"
-  integrity sha512-i6BokNlNDL93fpzNxN/LZSn6D6MzlO+i3qXt6iVZne3x1k7R46d5HlFB4P8tYydhgqOrRbIZEsnRd3kG7qGXyw==
+vue-sonner@^2.1.0:
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/vue-sonner/-/vue-sonner-2.1.0.tgz#7bf1203186385d18c02a2823c0077b0a180a82ec"
+  integrity sha512-zGIi3tacP8XUFuhBCyUFjDGTFwn/RG7IYV640Fe6f0W8UrnqlZK8lh0zA1hWOBqyi6iGu7WSvE2xSA0nLRdCAg==
 
 vue-tsc@^3.3.6:
   version "3.3.6"
